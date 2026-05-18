@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="https://bootswatch.com/5/journal/bootstrap.min.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="row">
+        <div class="col d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+
+          
+          <div class="card bg-warning mb-3" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Konwertor</h5>
+              <form method="post">
+                {% csrf_token %}
+                  <label for="liczba_dziesietna">Liczba dziesiętna:</label><br>
+                  <input type="text" id="liczba_dziesietna" name="liczba_dziesietna" value="{{dec}}" required><br>
+        
+                  <label for="liczba_binarna">Liczba binarna:</label><br>
+                  <input type="text" id="liczba_binarna" name="liczba_binarna" value="{{bin}}"><br>
+        
+                  <label for="liczba_szesnastkowa">Liczba binarna:</label><br>
+                  <input type="text" id="liczba_szesnastkowa" name="liczba_szesnastkowa" value="{{hex}}"><br>
+                  <br>
+                  <button type="submit" class="btn btn-dark ">Przelicz</button>
+              </form>
+            </div>
+          </div>
+          
+      </div>
+    </div>
+  </div>
+
+
+  
+ 
+
+
+</body>
+
+</html>
